@@ -17,7 +17,7 @@
 
 ## Integrantes
 
-### Integrante 1
+### 👤 Integrante 1
 **Nombre:** Julian Santiago Leon Perez
 
 **Mini biografía:**  
@@ -27,21 +27,21 @@ Fuera del ámbito académico, disfruto mucho practicar natación, jugar videojue
 
 ![Foto de Integrante 1](...)
 
-### Integrante 2
+### 👤 Integrante 2
 **Nombre:** 
 
 **Mini biografía:** 
 
 ![Foto de Integrante 2](...)
 
-### Integrante 3
+### 👤 Integrante 3
 **Nombre:** 
 
 **Mini biografía:** 
 
 ![Foto de Integrante 3](...)
 
-### Integrante 4
+### 👤 Integrante 4
 **Nombre:** 
 
 **Mini biografía:** 
