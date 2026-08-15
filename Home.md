@@ -50,7 +50,7 @@ Puedes consultar el Lean Canvas completo aquí:
 
 ## Historias de usuario inicial
 
-![Hisotrias de usuario](https://github.com/user-attachments/files/31103956/HU.Health.Control.1.docx)
+[📄 Historias de usuario](https://github.com/user-attachments/files/31103956/HU.Health.Control.1.docx)
 
 ## Diagrama de clases inicial
 
