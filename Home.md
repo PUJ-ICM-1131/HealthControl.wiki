@@ -1,12 +1,19 @@
-# HealthControl
+<div align="center">
 
-## Nombre del grupo
+#  HealthControl
 
-**Por definir**
+###  Tu salud, bajo control
 
-## Nombre del proyecto
+**Aplicación móvil para el seguimiento y control de la salud personal y familiar.**
 
-**HealthControl**
+</div>
+
+---
+
+## 👥 Nuestro equipo
+
+**Nombre del grupo:**  
+*Por definir*
 
 ## Integrantes
 
