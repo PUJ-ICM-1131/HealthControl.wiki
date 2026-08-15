@@ -61,6 +61,8 @@ Puedes consultar el Lean Canvas completo aquí:
 
 ## Historias de usuario inicial
 
+Puedes consultar las Historias de usuario aqui:
+
 [📄 Historias de usuario](https://github.com/user-attachments/files/31103956/HU.Health.Control.1.docx)
 
 ## Diagrama de clases inicial
