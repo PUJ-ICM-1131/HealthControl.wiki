@@ -20,7 +20,10 @@
 ### Integrante 1
 **Nombre:** Julian Santiago Leon Perez
 
-**Mini biografía:** 
+**Mini biografía:**  
+Soy Julian, tengo 20 años y nací en Bogotá, Colombia. Soy estudiante de Ingeniería de Sistemas y me apasiona la tecnología y todo lo relacionado con aprender cosas nuevas. Me gusta estar constantemente adquiriendo nuevos conocimientos y enfrentándome a nuevos retos.
+
+Fuera del ámbito académico, disfruto mucho practicar natación, jugar videojuegos y pasar tiempo con mi familia y amigos.
 
 ![Foto de Integrante 1](...)
 
@@ -37,6 +40,13 @@
 **Mini biografía:** 
 
 ![Foto de Integrante 3](...)
+
+### Integrante 4
+**Nombre:** 
+
+**Mini biografía:** 
+
+![Foto de Integrante 4](...)
 
 ---
 
