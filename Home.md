@@ -47,4 +47,5 @@ Puedes consultar el Lean Canvas completo aquí:
 
 ## Diagrama de clases inicial
 
-![Diagrama de clases](...)
+<img width="750" height="500" alt="WhatsApp Image 2026-08-03 at 8 41 08 PM" src="https://github.com/user-attachments/assets/34d2343f-9e35-47cb-b5ec-5de0fec69ef9" />
+
