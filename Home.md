@@ -12,8 +12,9 @@
 
 ## 👥 Nuestro equipo
 
-**Nombre del grupo:**  
-*Por definir*
+**Nombre del grupo: Androides**  
+
+<img width="220" height="182" alt="robot-android" src="https://github.com/user-attachments/assets/7975c3b2-82c5-481f-a457-0e8a23a58f9b" />
 
 ## Integrantes
 
