@@ -37,10 +37,10 @@ Tengo 22 años, soy de Bolivia, vine a Bogotá a concluir mi carrera de Ingenier
 ![Foto de Integrante 2](https://drive.google.com/file/d/1txm4RGXtInjgmJi5l3lMayWy4dskVL0e/view?usp=sharing)
 
 ### 👤 Integrante 3
-**Nombre:** 
+**Nombre:** Santiago Javier Silva Caliman
 
 **Mini biografía:** 
-
+Hola! Soy Santiago, tengo 20, estudio Ingeniería de Sistemas, tengo gran interés en programación, redes y ciberseguridad, al tiempo que trabajo en diversos proyectos académicos y personales. Me gustan mucho la tecnología y el automovilismo, en mis tiempos libres veo series, parcho con amigos o aprendo nuevas cosas. 
 ![Foto de Integrante 3](...)
 
 ### 👤 Integrante 4
