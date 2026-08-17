@@ -47,9 +47,12 @@ Hola! Soy Santiago, tengo 20, estudio Ingeniería de Sistemas, tengo gran inter�
 
 
 ### 👤 Integrante 4
-**Nombre:** 
+**Nombre:** Adam Kalel Ordoñez Herrera
 
-**Mini biografía:** 
+**Mini biografía:**
+Hola soy Kalel, tengo 19 años y nací en Fusagasugá, un pueblo más o menos cerca a Bogotá. Estudio Ingeniería de Sistemas y me apasionan los nuevos desafíos y el aprendizaje constante. Tengo un gran interés por la tecnología y por adquirir conocimientos que contribuyan a mi crecimiento personal y profesional en el campo de la ingeniería.
+
+Además de lo académico, me gusta mucho jugar fútbol, ir al gimnasio y jugar videojuegos.
 
 ![Foto de Integrante 4](...)
 
