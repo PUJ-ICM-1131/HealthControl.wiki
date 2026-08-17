@@ -29,11 +29,12 @@ Fuera del ámbito académico, disfruto mucho practicar natación, jugar videojue
 ![Foto de Integrante 1](...)
 
 ### 👤 Integrante 2
-**Nombre:** 
+**Nombre:** Marcelo Santiago Zeballos Murillo
 
 **Mini biografía:** 
+Tengo 22 años, soy de Bolivia, vine a Bogotá a concluir mi carrera de Ingeniería de Sistemas, me gusta mucho el aprender constantemente acerca de nuevas tecnologías o cosas de innoven en el mundo, fuera de la carrera me gusta mucho hacer deporte y conocer nuevos lugares.
 
-![Foto de Integrante 2](...)
+![Foto de Integrante 2](https://drive.google.com/file/d/1CupfNDaf3Fv0gmOAT2KflF6ikJ3u81qG/view?usp=drive_link)
 
 ### 👤 Integrante 3
 **Nombre:** 
