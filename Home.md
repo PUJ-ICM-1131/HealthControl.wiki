@@ -34,7 +34,7 @@ Fuera del ámbito académico, disfruto mucho practicar natación, jugar videojue
 **Mini biografía:** 
 Tengo 22 años, soy de Bolivia, vine a Bogotá a concluir mi carrera de Ingeniería de Sistemas, me gusta mucho el aprender constantemente acerca de nuevas tecnologías o cosas de innoven en el mundo, fuera de la carrera me gusta mucho hacer deporte y conocer nuevos lugares.
 
-<img width="220" height="182" alt="foto1" src="https://drive.google.com/file/d/1CupfNDaf3Fv0gmOAT2KflF6ikJ3u81qG/view?usp=sharing"/>
+![Descripción de la imagen](https://drive.google.com/file/d/1txm4RGXtInjgmJi5l3lMayWy4dskVL0e/view?usp=sharing)
 
 ### 👤 Integrante 3
 **Nombre:** 
