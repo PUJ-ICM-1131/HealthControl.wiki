@@ -9,7 +9,7 @@
 
 </div>
 
-**Aplicación móvil para el seguimiento y control de la salud personal y familiar.**
+
 
 </div>
 
