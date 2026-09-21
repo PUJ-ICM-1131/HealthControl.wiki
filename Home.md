@@ -79,10 +79,10 @@ Además de lo académico, me gusta mucho jugar fútbol, ir al gimnasio y jugar v
 
 | Página | Contenido | Estado |
 |---|---|---|
-| [Historias de Usuario](./Historias-de-Usuario) | Historias de usuario / casos de uso | Actualizado con esta entrega |
+| [Historias de Usuario](./Historias-de-Usuario) | Historias de usuario / casos de uso | Actualizado |
 | [Implementación](./Implementacion) | Pantallas construidas, stack técnico y mocks usados | Actualizado con esta entrega |
-| Diagrama de clases | Modelo de clases del dominio | En desarrollo — se actualiza aparte |
-| Prototipos de UI | Prototipos en herramienta de diseño (Figma/Balsamiq/etc.) | En desarrollo — se actualiza aparte |
+| Diagrama de clases | Modelo de clases del dominio | En desarrollo |
+| Prototipos de UI | Prototipos en herramienta de diseño (Figma/Balsamiq/etc.) | En desarrollo |
 
 ## Entregables (histórico)
 
@@ -90,14 +90,13 @@ Además de lo académico, me gusta mucho jugar fútbol, ir al gimnasio y jugar v
 
 [📄 Ver Lean Canvas](https://onedrive.live.com/:w:/g/personal/4b8f2558a8c087f2/IQC7C4a_jk4SR45KGUtXgOb4AQYeTvc9HxB5rhGcOeIgsDY?rtime=gTQ849763kg&redeem=aHR0cHM6Ly8xZHJ2Lm1zL3cvYy80YjhmMjU1OGE4YzA4N2YyL0lRQzdDNGFfams0U1I0NUtHVXRYZ09iNEFRWWVUdmM5SHhCNXJoR2NPZUlnc0RZP2U9TVFua01m)
 
-### Historias de usuario inicial (versión .docx original)
+### Historias de usuario inicial 
 
 [📄 Historias de usuario](https://github.com/user-attachments/files/31103956/HU.Health.Control.1.docx)
 
-> Versión actualizada y en formato tabla: página [Historias de Usuario](./Historias-de-Usuario).
+
 
 ### Diagrama de clases inicial
 
 <img width="750" height="500" alt="Diagrama de clases inicial" src="https://github.com/user-attachments/assets/34d2343f-9e35-47cb-b5ec-5de0fec69ef9" />
 
-> Este diagrama está en proceso de actualización para reflejar el modelo de datos actual (`Persona`, `PerfilUsuario`, `Cita`, `Medicamento`, etc.).
