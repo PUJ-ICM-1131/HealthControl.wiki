@@ -12,15 +12,10 @@
 
 ## Descripción del proyecto
 
-<!-- Borrador — ajústalo a como lo tengan redactado en el Lean Canvas / propuesta original -->
-HealthControl es una aplicación móvil que ayuda a las personas a llevar el control de su propia salud —citas médicas, tratamientos y recordatorios— en un solo lugar. Además, permite que un familiar o cuidador de confianza (rol **Acompañante**) haga seguimiento remoto a la salud de un **Titular**, vinculándose mediante un código, sin necesidad de compartir credenciales.
+HealthControl es una aplicación móvil que ayuda a las personas a llevar el control de su propia salud —citas médicas, tratamientos y recordatorios— en un solo lugar. Además, permite que un familiar o cuidador de confianza  haga seguimiento remoto a la salud de un **Titular**, vinculándose mediante un código, sin necesidad de compartir credenciales.
 
-## Propuesta de proyecto actualizada
 
-<!-- Borrador — completa/ajusta con lo que cambió desde el Lean Canvas inicial -->
-Desde la propuesta inicial, el alcance se consolidó alrededor de dos roles de usuario: **Titular** (gestiona su propia salud) y **Acompañante** (sigue la salud de un familiar vinculado). Esto se traduce en dos experiencias de home distintas dentro de la misma app, y en un flujo de vinculación por código que simula, sin backend real, cómo un titular autoriza a un acompañante.
 
-El Lean Canvas original sigue vigente como base; puedes consultarlo aquí:
 
 [📄 Ver Lean Canvas](https://onedrive.live.com/:w:/g/personal/4b8f2558a8c087f2/IQC7C4a_jk4SR45KGUtXgOb4AQYeTvc9HxB5rhGcOeIgsDY?rtime=gTQ849763kg&redeem=aHR0cHM6Ly8xZHJ2Lm1zL3cvYy80YjhmMjU1OGE4YzA4N2YyL0lRQzdDNGFfams0U1I0NUtHVXRYZ09iNEFRWWVUdmM5SHhCNXJoR2NPZUlnc0RZP2U9TVFua01m)
 
