@@ -1,7 +1,7 @@
 <div align="center">
 
 # HealthControl
-
+<img width="1254" height="1087" alt="WhatsApp Image 2026-09-21 at 3 07 52 PM" src="https://github.com/user-attachments/assets/c62ee2a5-3415-4106-8340-c4a378891441" />
 ### Tu salud, bajo control
 
 **Aplicación móvil para el seguimiento y control de la salud personal y familiar.**
@@ -9,6 +9,7 @@
 </div>
 
 ---
+
 
 ## Descripción del proyecto
 
