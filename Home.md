@@ -12,7 +12,7 @@
 
 ## Descripción del proyecto
 
-HealthControl es una aplicación móvil que ayuda a las personas a llevar el control de su propia salud —citas médicas, tratamientos y recordatorios— en un solo lugar. Además, permite que un familiar o cuidador de confianza  haga seguimiento remoto a la salud de un **Titular**, vinculándose mediante un código, sin necesidad de compartir credenciales.
+HealthControl es una aplicación móvil que ayuda a las personas a llevar el control de su propia salud citas médicas, tratamientos y recordatorios en un solo lugar. Además, permite que un familiar o cuidador de confianza  haga seguimiento remoto a la salud de un **Titular**, vinculándose mediante un código, sin necesidad de compartir credenciales.
 
 
 
