@@ -106,4 +106,5 @@ Además de lo académico, me gusta mucho jugar fútbol, ir al gimnasio y jugar v
 
 <img width="750" height="500" alt="Diagrama de clases inicial" src="https://github.com/user-attachments/assets/34d2343f-9e35-47cb-b5ec-5de0fec69ef9" />
 
+<img width="1039" height="734" alt="WhatsApp Image 2026-09-21 at 7 57 58 PM" src="https://github.com/user-attachments/assets/cdb0edb8-f89b-4778-959f-8bce8859a189" />
 
