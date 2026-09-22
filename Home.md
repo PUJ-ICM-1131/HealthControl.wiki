@@ -52,10 +52,7 @@ Fuera del ámbito académico, disfruto mucho practicar natación, jugar videojue
 **Mini biografía:**
 Tengo 22 años, soy de Bolivia, vine a Bogotá a concluir mi carrera de Ingeniería de Sistemas, me gusta mucho el aprender constantemente acerca de nuevas tecnologías o cosas de innoven en el mundo, fuera de la carrera me gusta mucho hacer deporte y conocer nuevos lugares.
 
-<!-- TODO: el link actual es de Google Drive ("view") y no se muestra como imagen dentro de GitHub.
-Sube la misma foto arrastrándola al editor de la wiki y reemplaza esta línea por el link que te dé GitHub, por ejemplo:
-<img width="150" alt="Foto de Marcelo" src="https://github.com/user-attachments/assets/TU-LINK-AQUI" />
--->
+<img width="110" height="110" alt="b5710287-ad5c-4bb8-9595-891085c0cedf" src="https://github.com/user-attachments/assets/ae3c0d1d-3254-4bf3-9abf-25e40e47017a" />
 
 ### 👤 Integrante 3
 **Nombre:** Santiago Javier Silva Caliman
