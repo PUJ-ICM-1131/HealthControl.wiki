@@ -1,4 +1,4 @@
-# Historias de Usuario
+# Historias de Usuario (Fase diseño)
 
 25 historias de usuario, organizadas en 8 módulos funcionales. Se enumeran con el formato `HU-XX` para poder referenciarlas desde el código, los commits y el diagrama de clases.
 
