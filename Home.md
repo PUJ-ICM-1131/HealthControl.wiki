@@ -105,4 +105,5 @@ Además de lo académico, me gusta mucho jugar fútbol, ir al gimnasio y jugar v
 ### Diagrama de clases inicial
 
 <img width="750" height="500" alt="Diagrama de clases inicial" src="https://github.com/user-attachments/assets/34d2343f-9e35-47cb-b5ec-5de0fec69ef9" />
+[CLASES_ICM (1).drawio](https://github.com/user-attachments/files/32492276/CLASES_ICM.1.drawio)
 
