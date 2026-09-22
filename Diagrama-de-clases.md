@@ -32,7 +32,7 @@ Representa a un familiar o persona asociada cuya salud sigue un usuario.
 
 ### `PerfilUsuario`
 
-El perfil de salud del usuario que inició sesión. Se arma en el onboarding.
+El perfil de salud del usuario que inició sesión.
 
 | Atributo | Tipo | Descripción |
 |---|---|---|
@@ -48,7 +48,7 @@ El perfil de salud del usuario que inició sesión. Se arma en el onboarding.
 | `personaVinculada` | PersonaVinculada? | Persona a la que este perfil sigue, si aplica |
 | `configurado` | Boolean | Define si al iniciar sesión se va al onboarding o directo al home |
 
-> No tiene un campo de rol/tipo fijo — ver la nota de diseño al final de la página.
+
 
 ### `PersonaVinculada`
 
