@@ -1,5 +1,5 @@
 
-
+# Diagrama de clases (Fase de diseño)
 <div align="center">
 <img width="750" alt="Diagrama de clases de HealthControl" src="https://github.com/user-attachments/assets/cdb0edb8-f89b-4778-959f-8bce8859a189" />
 </div>
