@@ -86,9 +86,9 @@ Además de lo académico, me gusta mucho jugar fútbol, ir al gimnasio y jugar v
 | Página | Contenido | Estado |
 |---|---|---|
 | [Historias de Usuario](./Historias-de-Usuario) | Historias de usuario / casos de uso | Actualizado |
-| [Implementación](./Implementacion) | Pantallas construidas, stack técnico y mocks usados | Actualizado con esta entrega |
-| [Diagrama de clases](./Diagrama-de-clases) |  Modelo de clases del dominio | En desarrollo |
-| [Prototipos de UI](Prototipo-de-UI) | Prototipos en herramienta de diseño (Figma/Balsamiq/etc.) | En desarrollo |
+| [Implementación](./Implementacion) | Pantallas construidas, stack técnico y mocks usados | Actualizado con entrega 1 |
+| [Diagrama de clases](./Diagrama-de-clases) |  Modelo de clases del dominio | Actualizado con entrega 1 |
+| [Prototipos de UI](Prototipo-de-UI) | Prototipos en herramienta de diseño (Figma/Balsamiq/etc.) | Actualizado con entrega 1 |
 
 ## Entregables (histórico)
 
