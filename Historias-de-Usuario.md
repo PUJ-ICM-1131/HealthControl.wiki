@@ -88,4 +88,3 @@ Esta entrega solo exige diseño de interfaz y navegación básica (con mocks par
 | Historial médico (HU-23, HU-24) | `HistoryScreen` | Listado implementado; sin exportación a PDF (HU-24) |
 | Monitoreo del acompañante (HU-25) | `MonitoreoScreen` | Pantalla implementada, pero no se puede llegar a ella navegando normalmente: no existe un selector de `tipoPerfil` en el onboarding, así que todo perfil nuevo queda como `TITULAR` por defecto |
 
-> ⚠️ Punto a resolver o al menos mencionar en la sustentación: el modelo Titular/Acompañante (eje de HU-02, HU-03, HU-04 y HU-25) está en el dominio y en la navegación, pero hoy no hay forma de elegir "Acompañante" desde la UI (ver `ProfileSetupScreen`/`PerfilSetupViewModel`).
