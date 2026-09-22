@@ -106,5 +106,5 @@ Además de lo académico, me gusta mucho jugar fútbol, ir al gimnasio y jugar v
 
 
 
-<img width="500" height="750" alt="WhatsApp Image 2026-09-21 at 9 40 50 PM (1)" src="https://github.com/user-attachments/assets/7542c917-4540-40ff-b548-f4740a0b6277" />
+<img width="300" height="500" alt="WhatsApp Image 2026-09-21 at 9 40 50 PM (1)" src="https://github.com/user-attachments/assets/7542c917-4540-40ff-b548-f4740a0b6277" />
 
