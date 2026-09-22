@@ -1,7 +1,7 @@
 
 # Diagrama de clases (Fase de diseño)
 <div align="center">
-<img width="1600" height="1128" alt="WhatsApp Image 2026-09-21 at 9 40 50 PM" src="https://github.com/user-attachments/assets/b8699939-f524-4f0e-8f12-4d6e0568e981" />
+<img width="750" height="750" alt="WhatsApp Image 2026-09-21 at 9 40 50 PM" src="https://github.com/user-attachments/assets/b8699939-f524-4f0e-8f12-4d6e0568e981" />
 
 </div>
 
