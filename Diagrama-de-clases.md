@@ -31,7 +31,7 @@ Representa a un familiar o persona asociada cuya salud sigue un **Titular** o un
 
 ### `PerfilUsuario`
 
-El perfil de salud del usuario que inició sesión. Se arma en el onboarding y define si la app se comporta como Titular o Acompañante.
+El perfil de salud del usuario que inició sesión. Se define dentro de la app si es "Titular" o "Acompañante"
 
 | Atributo | Tipo | Descripción |
 |---|---|---|
