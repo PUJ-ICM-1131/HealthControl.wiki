@@ -42,7 +42,7 @@ HealthControl es una aplicación móvil que ayuda a las personas a llevar el con
 Soy Julian, tengo 20 años y nací en Bogotá, Colombia. Soy estudiante de Ingeniería de Sistemas y me apasiona la tecnología y todo lo relacionado con aprender cosas nuevas. Me gusta estar constantemente adquiriendo nuevos conocimientos y enfrentándome a nuevos retos.
 
 Fuera del ámbito académico, disfruto mucho practicar natación, jugar videojuegos y pasar tiempo con mi familia y amigos.
-<img width="1200" height="1600" alt="WhatsApp Image 2026-09-21 at 8 57 15 PM" src="https://github.com/user-attachments/assets/80a5d360-255e-419d-a244-4db71ef361ba" />
+<img width="96" height="128" alt="WhatsApp Image 2026-09-21 at 8 57 15 PM" src="https://github.com/user-attachments/assets/80a5d360-255e-419d-a244-4db71ef361ba" />
 
 
 
