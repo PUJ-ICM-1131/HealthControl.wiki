@@ -98,7 +98,7 @@ Además de lo académico, me gusta mucho jugar fútbol, ir al gimnasio y jugar v
 
 ### Historias de usuario 
 
-[📄 Historias de usuario]
+
 
 [HU Health Control.docx](https://github.com/user-attachments/files/32492678/HU.Health.Control.docx)
 
