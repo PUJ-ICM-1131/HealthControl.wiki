@@ -2,6 +2,7 @@
 
 Las pantallas que conforman la interfaz de usuario de **Health Control**, organizadas por flujo de uso dentro de la aplicación.
 
+https://www.figma.com/design/w0HKGlSbfIfPsshKL9aOKD/Health-Control?node-id=0-1&t=oO2lXBxbf2HFJRiS-0
 ---
 
 ## 1. Autenticación y Registro
