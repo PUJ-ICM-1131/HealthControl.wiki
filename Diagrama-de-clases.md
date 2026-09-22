@@ -28,7 +28,7 @@ Representa a un familiar o persona asociada cuya salud sigue un usuario.
 | `nombre` | String | Nombre |
 | `apellido` | String | Apellido |
 | `telefono` | String | Teléfono de contacto |
-| `nombreCompleto` | String *(calculado)* | `"$nombre $apellido"` |
+| `nombreCompleto` | String *(calculado)* | Nombre completo |
 
 ### `PerfilUsuario`
 
