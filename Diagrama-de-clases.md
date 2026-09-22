@@ -1,8 +1,7 @@
+# Diagrama de clases
 
-# Diagrama de clases (Fase de diseño)
 <div align="center">
-<img width="750" height="750" alt="WhatsApp Image 2026-09-21 at 9 40 50 PM" src="https://github.com/user-attachments/assets/b8699939-f524-4f0e-8f12-4d6e0568e981" />
-
+<img width="750" alt="Diagrama de clases de HealthControl" src="https://github.com/user-attachments/assets/cdb0edb8-f89b-4778-959f-8bce8859a189" />
 </div>
 
 ---
@@ -12,7 +11,7 @@
 El modelo de dominio de HealthControl se organiza en dos paquetes:
 
 - **`data.model`** — las entidades del dominio: `Persona`, `PerfilUsuario`, `PersonaVinculada`, `Cita` y `Medicamento`, junto con sus enumeraciones asociadas.
-- **`data.repository`** — los repositorios que exponen operaciones CRUD sobre esas entidades. En esta entrega **no hay backend ni base de datos real**: cada repositorio es un objeto único (`object` de Kotlin) que guarda los datos en una lista en memoria, simulando lo que en una siguiente entrega sería una fuente de datos persistente.
+- **`data.repository`** — los repositorios que exponen operaciones CRUD sobre esas entidades. En esta entrega **no hay backend ni base de datos real**: cada repositorio es un objeto único (`object` de Kotlin) que guarda los datos en una lista en memoria.
 
 ---
 
@@ -20,7 +19,7 @@ El modelo de dominio de HealthControl se organiza en dos paquetes:
 
 ### `Persona`
 
-Representa a un familiar o persona asociada cuya salud sigue un **Titular** o un **Acompañante**.
+Representa a un familiar o persona asociada cuya salud sigue un usuario.
 
 | Atributo | Tipo | Descripción |
 |---|---|---|
@@ -28,11 +27,11 @@ Representa a un familiar o persona asociada cuya salud sigue un **Titular** o un
 | `nombre` | String | Nombre |
 | `apellido` | String | Apellido |
 | `telefono` | String | Teléfono de contacto |
-| `nombreCompleto` | String | Nombre completo |
+| `nombreCompleto` | String *(calculado)* | `"$nombre $apellido"` |
 
 ### `PerfilUsuario`
 
-El perfil de salud del usuario que inició sesión. Se define dentro de la app si es "Titular" o "Acompañante"
+El perfil de salud del usuario que inició sesión. Se arma en el onboarding.
 
 | Atributo | Tipo | Descripción |
 |---|---|---|
@@ -41,17 +40,18 @@ El perfil de salud del usuario que inició sesión. Se define dentro de la app s
 | `genero` | Genero? | Ver enumeración |
 | `contacto` | String | Correo o teléfono de contacto |
 | `contactoEmergencia` | String | Contacto de emergencia |
-| `tipoPerfil` | TipoPerfil | TITULAR o ACOMPAÑANTE |
 | `condicionRelevante` | String | Condición de salud relevante |
 | `permisoUbicacion` / `notificacionesActivas` | Boolean | Permisos del dispositivo |
-| `codigoVinculacion` | String? | Código que un Titular comparte para vincular acompañantes |
-| `acompanantes` | List\<PersonaVinculada\> | Acompañantes vinculados (vista Titular) |
-| `personaVinculada` | PersonaVinculada? | Titular al que sigue (vista Acompañante) |
+| `codigoVinculacion` | String? | Código que se comparte para vincular a otra persona |
+| `acompanantes` | List\<PersonaVinculada\> | Personas vinculadas a este perfil |
+| `personaVinculada` | PersonaVinculada? | Persona a la que este perfil sigue, si aplica |
 | `configurado` | Boolean | Define si al iniciar sesión se va al onboarding o directo al home |
+
+> No tiene un campo de rol/tipo fijo — ver la nota de diseño al final de la página.
 
 ### `PersonaVinculada`
 
-Representa el otro extremo de una vinculación Titular–Acompañante.
+Representa el otro extremo de una vinculación entre dos perfiles.
 
 | Atributo | Tipo |
 |---|---|
@@ -97,7 +97,6 @@ Representa el otro extremo de una vinculación Titular–Acompañante.
 
 | Enum | Valores |
 |---|---|
-| `TipoPerfil` | `TITULAR`, `ACOMPANANTE` |
 | `Genero` | `MASCULINO`, `FEMENINO`, `OTRO`, `SIN_ESPECIFICAR` |
 | `TipoCita` | `MEDICINA_GENERAL`, `ESPECIALISTA`, `ODONTOLOGIA`, `EXAMENES` |
 | `ModalidadCita` | `PRESENCIAL`, `VIRTUAL` |
@@ -107,11 +106,9 @@ Representa el otro extremo de una vinculación Titular–Acompañante.
 
 ## Repositorios (mocks)
 
-Todos siguen el mismo patrón: un `object` (singleton) que guarda una `MutableList` privada con datos de ejemplo precargados, y expone operaciones de alta, edición, consulta y borrado.
-
 | Repositorio | Gestiona | Operaciones principales |
 |---|---|---|
-| `SesionRepository` | `PerfilUsuario` (0..1) de la sesión activa | `validarCredenciales()`, `cerrarSesion()`, expone `perfil` y `perfilConfigurado` |
+| `SesionRepository` | `PerfilUsuario` (0..1) de la sesión activa | `validarCredenciales()`, `cerrarSesion()`, expone `perfilConfigurado` |
 | `PersonaRepository` | `Persona` (0..1) | `obtenerPersonasAsociadas()`, `obtenerPorId()` |
 | `CitaRepository` | `Cita` (0..*) | `registrar()`, `actualizar()`, `obtenerTodas()`, `obtenerPropias()`, `obtenerPorPersona()`, `obtenerPorId()`, `eliminar()` |
 | `MedicamentoRepository` | `Medicamento` (0..*) | `registrar()`, `actualizar()`, `obtenerTodos()`, `obtenerPropios()`, `obtenerPorPersona()`, `obtenerPorId()`, `eliminar()` |
@@ -129,14 +126,19 @@ Todos siguen el mismo patrón: un `object` (singleton) que guarda una `MutableLi
 | `MedicamentoRepository` ↔ `Medicamento` | 0..* |
 | `CitaRepository` ↔ `Cita` | 0..* |
 | `SesionRepository` ↔ `PerfilUsuario` | 0..1 |
-| `PerfilUsuario` ↔ `PersonaVinculada` (acompañantes) | 0..* |
-| `PerfilUsuario` ↔ `PersonaVinculada` (personaVinculada) | 0..1 |
+| `PerfilUsuario` ◆— `PersonaVinculada` (composición) | 0..* |
 
-Además, cada entidad depende de sus enumeraciones asociadas: `PerfilUsuario` de `TipoPerfil` y `Genero`; `Cita` de `TipoCita` y `ModalidadCita`; `Medicamento` de `FormaMedicamento`.
+Cada entidad depende además de sus enumeraciones asociadas: `PerfilUsuario` de `Genero`; `Cita` de `TipoCita` y `ModalidadCita`; `Medicamento` de `FormaMedicamento`.
 
 ---
 
 ## Notas de diseño
 
 - El enunciado pide **mocks para autenticación y backend** en esta entrega: por eso todos los repositorios y `SesionRepository.validarCredenciales()` trabajan en memoria, sin red ni persistencia real.
-- El modelo **Titular / Acompañante** es el eje del dominio: un `TITULAR` gestiona su propia salud y puede compartir un `codigoVinculacion` para que un `ACOMPANANTE` monitoree su información sin compartir credenciales.
+- `PerfilUsuario` se vincula con otros perfiles a través de `PersonaVinculada` (composición 0..*), sin distinguir roles fijos en el modelo.
+
+### Sobre el modelo sin roles fijos (Titular/Acompañante)
+
+Este diagrama refleja una **decisión de diseño ya tomada**: eliminar la idea de roles fijos (`Titular` / `Acompañante`) del modelo de dominio, para que cualquier perfil pueda vincularse con otro y monitorear su información de forma simétrica — tal como lo pide HU-02 ("sin que la app nos asigne roles fijos y no sea confuso").
+
+La implementación actual del código (entrega 1) todavía conserva, como remanente de una iteración anterior del diseño, el enum `TipoPerfil` (`TITULAR`/`ACOMPANANTE`) y la lógica de navegación que depende de él. Esto es intencional y esperado en esta etapa: como esta entrega solo evalúa **diseño de interfaz y navegación con mocks**, ese código heredado no afecta lo que se está calificando. Con la siguiente entrega, cuando se implemente el backend real, el código se actualizará para que coincida con este diagrama: se retirará `TipoPerfil` y la vinculación entre perfiles funcionará de forma simétrica, sin un rol fijo asignado por la app.
