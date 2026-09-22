@@ -105,5 +105,6 @@ Además de lo académico, me gusta mucho jugar fútbol, ir al gimnasio y jugar v
 ### Diagrama de clases 
 
 
-<img width="750" height="500" alt="WhatsApp Image 2026-09-21 at 7 57 58 PM" src="https://github.com/user-attachments/assets/cdb0edb8-f89b-4778-959f-8bce8859a189" />
+
+<img width="1600" height="1128" alt="WhatsApp Image 2026-09-21 at 9 40 50 PM (1)" src="https://github.com/user-attachments/assets/7542c917-4540-40ff-b548-f4740a0b6277" />
 
