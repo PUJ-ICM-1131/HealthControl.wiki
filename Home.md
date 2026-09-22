@@ -71,7 +71,7 @@ Hola soy Kalel, tengo 19 años y nací en Fusagasugá, un pueblo más o menos ce
 
 Además de lo académico, me gusta mucho jugar fútbol, ir al gimnasio y jugar videojuegos.
 
-<img width="110" height="110" alt="WhatsApp Image 2026-09-22 at 9 30 11 AM" src="https://github.com/user-attachments/assets/cd6a1257-8826-4010-88f1-76c825a88f1f" />
+<img width="110" height="140" alt="WhatsApp Image 2026-09-22 at 9 30 11 AM" src="https://github.com/user-attachments/assets/cd6a1257-8826-4010-88f1-76c825a88f1f" />
 
 
 <!-- TODO: falta subir la foto, igual que Integrante 1:
