@@ -1,8 +1,9 @@
 # Diagrama de clases
 
 <div align="center">
-<img width="750" alt="Diagrama de clases de HealthControl" src="https://github.com/user-attachments/assets/cdb0edb8-f89b-4778-959f-8bce8859a189" />
+<img width="750"  alt="WhatsApp Image 2026-09-21 at 9 40 50 PM" src="https://github.com/user-attachments/assets/9514faac-29fe-4998-8c1e-644b3a2332c2" />
 </div>
+
 
 ---
 
