@@ -30,8 +30,6 @@ HealthControl es una aplicación móvil que ayuda a las personas a llevar el con
 | 🗺️ Mapas y localización | Mapa **Mapbox** con la ubicación del celular en tiempo real y la de un familiar (simulada) |
 | 🧭 Rutas | Rutas a pie o en carro entre dos puntos, con distancia y tiempo estimado |
 
-📄 Detalle técnico en [Implementación mono-usuario](./Implementación-mono-usuario) · 🎥 [Ver video de la demostración](URL_DEL_VIDEO)
-
 ---
 
 ## 🛠️ Tecnologías
@@ -112,7 +110,7 @@ Además de lo académico, me gusta mucho jugar fútbol, ir al gimnasio y jugar v
 ### Entrega 2: Implementación mono-usuario
 
 - 🎥 [Video de la demostración](URL_DEL_VIDEO)
-- 📄 [Implementación mono-usuario](./Implementación-mono-usuario)
+
 
 ### Entrega 1: Diseño
 
