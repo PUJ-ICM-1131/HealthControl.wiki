@@ -119,7 +119,6 @@ Además de lo académico, me gusta mucho jugar fútbol, ir al gimnasio y jugar v
 ### Entrega 2: Implementación mono-usuario
 
 - 🎥 [Video de la demostración](URL_DEL_VIDEO)
-- 📄 [Documentación de la entrega 2](./Entrega-2-Implementacion)
 
 ### Entrega 1: Diseño
 
