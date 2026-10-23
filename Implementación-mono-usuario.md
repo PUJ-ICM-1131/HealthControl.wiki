@@ -1,4 +1,4 @@
-# Implementación mono-usuario
+
 
 Implementación funcional de HealthControl para **un solo usuario**: autenticación con Firebase, base de datos en la nube, acceso a hardware, sensores, mapas y rutas.
 
