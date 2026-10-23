@@ -101,7 +101,6 @@ Además de lo académico, me gusta mucho jugar fútbol, ir al gimnasio y jugar v
 
 | Página | Contenido | Estado |
 |---|---|---|
-| [Entrega 2: Implementación](./Entrega-2-Implementacion) | Resumen de la entrega 2 frente a la rúbrica y guion de la demo |  Entrega 2 |
 | [Autenticación](./Autenticacion) | Firebase Authentication: correo/contraseña, Google y huella |  Entrega 2 |
 | [Base de datos](./Base-de-datos) | Estructura de Cloud Firestore |  Entrega 2 |
 | [Acceso a hardware](./Hardware) | Cámara, galería y almacenamiento interno |  Entrega 2 |
