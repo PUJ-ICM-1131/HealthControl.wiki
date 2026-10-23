@@ -19,9 +19,7 @@ HealthControl es una aplicación móvil que ayuda a las personas a llevar el con
 
 ---
 
-##  Estado actual del proyecto
-
-**Entrega 2: Implementación mono-usuario** 🟢
+## 🚀 Estado actual del proyecto
 
 | Funcionalidad | Qué hace la app |
 |---|---|
@@ -32,7 +30,7 @@ HealthControl es una aplicación móvil que ayuda a las personas a llevar el con
 | 🗺️ Mapas y localización | Mapa **Mapbox** con la ubicación del celular en tiempo real y la de un familiar (simulada) |
 | 🧭 Rutas | Rutas a pie o en carro entre dos puntos, con distancia y tiempo estimado |
 
-🎥 [Ver video de la demostración](URL_DEL_VIDEO)
+📄 Detalle técnico en [Implementación mono-usuario](./Implementación-mono-usuario) · 🎥 [Ver video de la demostración](URL_DEL_VIDEO)
 
 ---
 
@@ -99,37 +97,25 @@ Además de lo académico, me gusta mucho jugar fútbol, ir al gimnasio y jugar v
 
 ## 📚 Documentación del proyecto
 
-| Página | Contenido | Estado |
-|---|---|---|
-| [Autenticación](./Autenticacion) | Firebase Authentication: correo/contraseña, Google y huella |  Entrega 2 |
-| [Base de datos](./Base-de-datos) | Estructura de Cloud Firestore |  Entrega 2 |
-| [Acceso a hardware](./Hardware) | Cámara, galería y almacenamiento interno |  Entrega 2 |
-| [Sensores](./Sensores) | Acelerómetro, huella dactilar y sensor de luz |  Entrega 2 |
-| [Mapas y localización](./Mapas-y-localizacion) | Mapbox y ubicación en tiempo real |  Entrega 2 |
-| [Rutas](./Rutas) | Rutas a pie o en carro con Mapbox Directions |  Entrega 2 |
-| [Diagrama de clases](./Diagrama-de-clases) | Modelo de clases y su evolución |  Actualizado con entrega 2 |
-| [Historias de Usuario](./Historias-de-Usuario) | 25 historias de usuario y su cobertura por entrega |  Actualizado con entrega 2 |
-| [Prototipos de UI](./Diseño-de-UI) | Prototipos en Figma | Entrega 1 |
-| [Código fuente](https://github.com/PUJ-ICM-1131/HealthControl/tree/main/app/src/main/java/com/icm2630/proyecto) | Pantallas, navegación, modelos y repositorios |  Actualizado con entrega 2 |
+| Página | Contenido |
+|---|---|
+| [Historias de Usuario](./Historias-de-Usuario) | 25 historias de usuario y su estado de implementación |
+| [Implementación mono-usuario](./Implementación-mono-usuario) | Autenticación, base de datos, hardware, sensores, mapas y rutas |
+| [Diagrama de clases](./Diagrama-de-clases) | Modelo de clases del dominio |
+| [Prototipos de UI](./Diseño-de-UI) | Prototipos en Figma |
+| [Código fuente](https://github.com/PUJ-ICM-1131/HealthControl/tree/main/app/src/main/java/com/icm2630/proyecto) | Pantallas, navegación, modelos y repositorios |
 
 ---
 
-## Entregables (histórico)
+## 📦 Entregables (histórico)
 
 ### Entrega 2: Implementación mono-usuario
 
 - 🎥 [Video de la demostración](URL_DEL_VIDEO)
+- 📄 [Implementación mono-usuario](./Implementación-mono-usuario)
 
 ### Entrega 1: Diseño
 
 #### Lean Canvas
 
-[📄 Ver Lean Canvas](https://onedrive.live.com/:w:/g/personal/4b8f2558a8c087f2/IQC7C4a_jk4SR45KGUtXgOb4AQYeTvc9HxB5rhGcOeIgsDY?rtime=gTQ849763kg&redeem=aHR0cHM6Ly8xZHJ2Lm1zL3cvYy80YjhmMjU1OGE4YzA4N2YyL0lRQzdDNGFfams0U1I0NUtHVXRYZ09iNEFRWWVUdmM5SHhCNXJoR2NPZUlnc0RZP2U9TVFua01m)
-
-#### Historias de usuario
-
-[HU Health Control.docx](https://github.com/user-attachments/files/32492678/HU.Health.Control.docx)
-
-#### Diagrama de clases
-
-<img width="550" height="500" alt="WhatsApp Image 2026-09-21 at 9 40 50 PM (1)" src="https://github.com/user-attachments/assets/7542c917-4540-40ff-b548-f4740a0b6277" />
+[📄 Ver Lean Canvas](https://onedrive.live.com/:w:/g/personal/4b8f2558a8c087f2/IQC7C4a_jk4SR45KGUtXgOb4AQYeTvc9HxB5rhGcOeIgsDY?rtime=gTQ849763kg&redeem=aHR0cHM6Ly8xZHJ2Lm1zL3cvYy80YjhmMjU1OGE4YzA4N2YyL0lRQzdDNGFfams0U1I0N
