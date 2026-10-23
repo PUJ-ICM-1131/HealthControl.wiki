@@ -35,17 +35,6 @@ El estado de cada historia de usuario está en [Historias de Usuario](./Historia
 | Desbloqueo con huella | `BiometricPrompt` + sesión persistida de Firebase (ver sección 4) |
 | Cerrar sesión | `FirebaseAuth.signOut()` y limpieza del estado en memoria |
 
-### Flujo después de autenticarse
-```mermaid
-flowchart TD
-    A[Login / Registro / Google] -->|Firebase Auth OK| B{¿Existe usuarios/uid en Firestore?}
-    B -- No --> C[UsuarioRepository.crearPerfil<br/>crea usuarios/uid + reserva codigos/codigo]
-    C --> D[Onboarding: Configurar perfil]
-    B -- Sí --> E{¿perfil.configurado?}
-    E -- No --> D
-    E -- Sí --> F[Inicio]
-    D -->|UsuarioRepository.guardarPerfil| F
-```
 
 - El **uid** de Firebase identifica todos los datos del usuario en Firestore (`SesionRepository.uidActual`).
 - Al crear la cuenta se reserva un **código de vinculación único** de 6 caracteres. Se reserva dentro de una transacción para que dos usuarios no reciban el mismo código.
