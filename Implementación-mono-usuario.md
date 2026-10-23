@@ -1,4 +1,4 @@
-# Implementación mono-usuario
+
 
 Esta página documenta la implementación funcional de HealthControl para **un solo usuario**: autenticación real con Firebase, perfil guardado en Cloud Firestore, acceso a cámara, galería y almacenamiento, sensores del dispositivo, mapas con localización en tiempo real y cálculo de rutas.
 
