@@ -108,7 +108,6 @@ Además de lo académico, me gusta mucho jugar fútbol, ir al gimnasio y jugar v
 | [Sensores](./Sensores) | Acelerómetro, huella dactilar y sensor de luz |  Entrega 2 |
 | [Mapas y localización](./Mapas-y-localizacion) | Mapbox y ubicación en tiempo real |  Entrega 2 |
 | [Rutas](./Rutas) | Rutas a pie o en carro con Mapbox Directions |  Entrega 2 |
-| [Diagrama de casos de uso](./Diagrama-de-casos-de-uso) | Casos de uso por módulo y su evolución |  Entrega 2 |
 | [Diagrama de clases](./Diagrama-de-clases) | Modelo de clases y su evolución |  Actualizado con entrega 2 |
 | [Historias de Usuario](./Historias-de-Usuario) | 25 historias de usuario y su cobertura por entrega |  Actualizado con entrega 2 |
 | [Prototipos de UI](./Diseño-de-UI) | Prototipos en Figma | Entrega 1 |
