@@ -113,10 +113,11 @@ Además de lo académico, me gusta mucho jugar fútbol, ir al gimnasio y jugar v
 
 ### Historias de usuario (Actualizadas Entrega 2)
 
-
 [HU_HealthControl.docx](https://github.com/user-attachments/files/33896886/HU_HealthControl.docx)
 
+### Diagrama de Paquetes (Actualizado Entrega 2)
 
+<img width="524" height="566" alt="Captura de pantalla 2026-10-23 a la(s) 9 58 23 p m" src="https://github.com/user-attachments/assets/46add602-8e1a-43ea-9f0a-0ce93ed484ec" />
 
 ### Diagrama de clases (Actualizado Entrega 2)
 
