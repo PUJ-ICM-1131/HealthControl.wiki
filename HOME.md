@@ -121,7 +121,6 @@ Además de lo académico, me gusta mucho jugar fútbol, ir al gimnasio y jugar v
 
 ### Diagrama de clases (Actualizado Entrega 2)
 
+<img width="9747" height="6037" alt="HealthControl-diagrama-de-clases-3" src="https://github.com/user-attachments/assets/4e0eebd5-5536-4439-8aba-8b793186001e" />
 
-
-<img width="550" height="500" alt="WhatsApp Image 2026-09-21 at 9 40 50 PM (1)" src="https://github.com/user-attachments/assets/7542c917-4540-40ff-b548-f4740a0b6277" />
 
