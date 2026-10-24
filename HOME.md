@@ -111,14 +111,14 @@ Además de lo académico, me gusta mucho jugar fútbol, ir al gimnasio y jugar v
 
 [📄 Ver Lean Canvas](https://onedrive.live.com/:w:/g/personal/4b8f2558a8c087f2/IQC7C4a_jk4SR45KGUtXgOb4AQYeTvc9HxB5rhGcOeIgsDY?rtime=gTQ849763kg&redeem=aHR0cHM6Ly8xZHJ2Lm1zL3cvYy80YjhmMjU1OGE4YzA4N2YyL0lRQzdDNGFfams0U1I0NUtHVXRYZ09iNEFRWWVUdmM5SHhCNXJoR2NPZUlnc0RZP2U9TVFua01m)
 
-### Historias de usuario 
+### Historias de usuario (Actualizadas Entrega 2)
 
 
 [HU_HealthControl.docx](https://github.com/user-attachments/files/33896886/HU_HealthControl.docx)
 
 
 
-### Diagrama de clases 
+### Diagrama de clases (Actualizado Entrega 2)
 
 
 
