@@ -82,15 +82,27 @@
 
 ## Estado de implementación
 
-| Módulo | Implementadas | Parciales | Pendientes | Pantallas / clases |
+Estado al cierre de la entrega 3 (implementación multi-usuario).
+
+| Módulo | Implementadas | Parciales | Pendientes | Código principal |
 |---|---|---|---|---|
-| Perfiles y autenticación | HU-01, HU-05, HU-06, HU-07, HU-08, HU-09 | HU-02, HU-03, HU-04 (vinculación por código con datos simulados) | — | `LoginScreen`, `RegisterScreen`, `ProfileSetupScreen`, `ProfileScreen`, `SesionRepository`, `GoogleAuth`, `UsuarioRepository` |
+| Perfiles y autenticación | HU-01, HU-02, HU-03, HU-04, HU-05, HU-06, HU-07, HU-08, HU-09 | — | — | `LoginScreen`, `RegisterScreen`, `ProfileSetupScreen`, `ProfileScreen`, `VinculacionesSection`, `VinculacionRepository`, `UsuarioRepository` |
 | Citas médicas | HU-10, HU-11, HU-12, HU-13, HU-14 | — | — | `AppointmentRegisterScreen`, `DetalleCitaScreen`, `RemindersScreen`, `HistoryScreen`, `CitaRepository` |
-| Medicamentos | HU-15, HU-16 | — | HU-17, HU-18 | `MedicationRegisterScreen`, `DetalleMedicamentoScreen`, `MedicamentoRepository` |
-| GPS y mapas | HU-20, HU-23 | HU-19 (búsqueda de lugares, sin listado automático de centros médicos), HU-22 (ubicación simulada) | HU-21 | `MapScreen`, `MapViewModel`, `RutaRepository`, `GeocodingRepository`, `rememberMapLight` |
+| Medicamentos | HU-15, HU-16, HU-17 | HU-18 (el acompañante consulta las tomas confirmadas de su familiar, sin un historial de adherencia por periodos) | — | `MedicationRegisterScreen`, `DetalleMedicamentoScreen`, `MedicamentoRepository`, `TomaRepository`, `TomasViewModel` |
+| GPS y mapas | HU-19, HU-20, HU-22, HU-23 | — | HU-21 | `MapScreen`, `MapViewModel`, `RutaRepository`, `CentroSaludRepository`, `UbicacionRepository`, `SeguimientoUbicacionService`, `rememberMapLight` |
 | Sensor de salud (smartwatch) | — | — | HU-24, HU-25, HU-26 | — |
-| Contactos y notificaciones | HU-30 | HU-27 (el contacto se escribe en el perfil, no se elige de la agenda), HU-28 (lista de pendientes, sin notificaciones), HU-29 (llamada al contacto tras una caída) | — | `CaidaDetector`, `AlertaCaidaDialog`, `RemindersScreen` |
+| Contactos y notificaciones | HU-27, HU-28, HU-30 | HU-29 (tras una caída se abre el marcador con el contacto de emergencia; no se le envía un aviso automático) | — | `ContactosRepository`, `SeleccionarContactoButton`, `Notificaciones`, `RecordatoriosProgramados`, `AvisosVinculacion`, `CaidaDetector`, `AlertaCaidaDialog` |
 | Historial médico | — | HU-31 (citas y medicamentos, sin signos vitales) | HU-32 | `HistoryScreen` |
-| Monitoreo | HU-34 | HU-33 (datos simulados del familiar) | — | `ProfileScreen`, `MapScreen`, `FamiliarSimulator` |
+| Monitoreo | HU-34 | HU-33 (el acompañante consulta citas, medicamentos y tomas de su familiar desde Inicio y Pendientes, y su ubicación desde el mapa) | — | `HomeScreen`, `RemindersScreen`, `MapScreen`, `BannerFamiliar` |
+
+Cambios frente a la entrega 2:
+
+- **HU-02, HU-03 y HU-04:** la vinculación es real entre cuentas, por código o código QR, con varias personas a la vez y permiso opcional de gestión.
+- **HU-17:** cada dosis se puede marcar como tomada y queda guardada en Firestore.
+- **HU-19:** botón "Centros de salud cercanos" con la Mapbox Search Box API.
+- **HU-20:** desde el detalle de la cita se abre el mapa en su dirección para trazar la ruta.
+- **HU-22:** la ubicación de la persona vinculada es real y se actualiza en tiempo real.
+- **HU-27:** el contacto de emergencia se elige desde la agenda del teléfono.
+- **HU-28:** recordatorios con notificaciones del sistema para dosis y citas.
 
 Los términos "titular" y "acompañante" se conservan en el texto de las historias, pero en la app no son roles fijos: cualquier usuario puede vincularse con otro (HU-02).
