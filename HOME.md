@@ -24,11 +24,13 @@ HealthControl es una aplicación móvil que ayuda a las personas a llevar el con
 | Funcionalidad | Qué hace la app |
 |---|---|
 | 🔐 Autenticación | Registro e inicio de sesión con **Firebase** (correo/contraseña y Google) y desbloqueo con huella |
-| 🗄️ Base de datos | Perfil del usuario guardado en **Cloud Firestore** |
-| 📷 Hardware | Cámara, galería y almacenamiento interno para fotos de perfil, órdenes médicas y soportes de citas |
-| 📳 Sensores | Acelerómetro para detectar caídas y lector de huella dactilar |
-| 🗺️ Mapas y localización | Mapa **Mapbox** con la ubicación del celular en tiempo real y la de un familiar (simulada) |
-| 🧭 Rutas | Rutas a pie o en carro entre dos puntos, con distancia y tiempo estimado |
+| 🗄️ Base de datos multi-usuario | **Cloud Firestore** con perfiles, citas, medicamentos y tomas; vínculos entre usuarios con permisos de consulta y de gestión |
+| 👥 Vinculación | Solicitudes por código o **código QR**, con aceptación, rechazo y desvinculación, todo en tiempo real |
+| 📍 Seguimiento en tiempo real | Las personas vinculadas ven en el mapa la ubicación en vivo de quien la comparte, incluso con la app minimizada |
+| 🔔 Notificaciones | Recordatorios de dosis y citas, y avisos de solicitudes y nuevos registros de las personas vinculadas |
+| 🌐 Servicios REST | Mapbox Directions (rutas), Mapbox Search Box (centros de salud cercanos) y goQR.me (código QR) |
+| 📷 Hardware | Cámara, galería, almacenamiento interno y contactos de la agenda |
+| 📳 Sensores | Acelerómetro para detectar caídas, sensor de luz para el modo oscuro del mapa y lector de huella |
 
 ---
 
@@ -39,9 +41,11 @@ HealthControl es una aplicación móvil que ayuda a las personas a llevar el con
 | Kotlin + Jetpack Compose (Material 3) | Interfaz de la app Android |
 | Navigation 3 | Navegación entre pantallas |
 | Firebase Authentication | Registro e inicio de sesión |
-| Cloud Firestore | Base de datos en la nube |
-| Mapbox Maps SDK + Directions API | Mapa y cálculo de rutas |
-| Google Play Services Location | Ubicación en tiempo real |
+| Cloud Firestore | Base de datos multi-usuario en tiempo real |
+| Mapbox Maps SDK + Directions API + Search Box API | Mapa, rutas y centros de salud cercanos |
+| Google Play Services Location + Foreground Service | Ubicación en tiempo real y seguimiento en segundo plano |
+| AlarmManager + NotificationCompat | Recordatorios y notificaciones |
+| goQR.me API + ZXing | Generación y lectura del código QR de vinculación |
 | AndroidX Biometric | Desbloqueo con huella |
 | Coil | Visualización de imágenes |
 
@@ -97,8 +101,9 @@ Además de lo académico, me gusta mucho jugar fútbol, ir al gimnasio y jugar v
 
 | Página | Contenido |
 |---|---|
-| [Historias de Usuario](./Historias-de-Usuario) | 25 historias de usuario y su estado de implementación |
-| [Implementación mono-usuario](./Implementación-mono-usuario) | Autenticación, base de datos, hardware, sensores, mapas y rutas |
+| [Historias de Usuario](./Historias-de-Usuario) | 34 historias de usuario y su estado de implementación |
+| [Implementación multi-usuario](./Implementación-multi-usuario) | Entrega 3: base de datos multi-usuario, tiempo real, seguimiento de ubicación, notificaciones, servicios REST y hardware |
+| [Implementación mono-usuario](./Implementación-mono-usuario) | Entrega 2: autenticación, base de datos, hardware, sensores, mapas y rutas |
 | [Diagrama de clases](./Diagrama-de-clases) | Modelo de clases del dominio |
 | [Prototipos de UI](./Diseño-de-UI) | Prototipos en Figma |
 | [Código fuente](https://github.com/PUJ-ICM-1131/HealthControl/tree/main/app/src/main/java/com/icm2630/proyecto) | Pantallas, navegación, modelos y repositorios |
